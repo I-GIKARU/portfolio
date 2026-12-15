@@ -55,7 +55,7 @@ ${resumeData.projects.map((project, index) =>
   `${index + 1}. ${project.title}
   Technologies: ${project.technologies.join(', ')}
   Description: ${project.description}
-  ${project.github ? `GitHub: ${project.github}` : ''}`
+  ${'live' in project && project.live ? `Live: ${project.live}` : ''}`
 ).join('\n\n')}
 
 ACHIEVEMENTS:

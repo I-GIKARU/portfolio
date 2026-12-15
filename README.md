@@ -32,12 +32,6 @@ The portfolio features an intelligent AI assistant that can answer questions abo
 3. **MNCPeople & PropertyHub** - Unified HR, leave and property management platform with WhatsApp AI
 4. **TBM Customer Service Platform** - AI-assisted repair tracking with OTP portals and LangChain assistant
 5. **Tender Scout & TenderCRM** - AI procurement intelligence agent and bid-management CRM
-6. **AI Data Analysis Platform** - Full-stack data science platform with ML analysis
-7. **AI-Powered Cybersecurity Agent** - Multi-agent autonomous security platform with LangGraph
-8. **ShopEasy B2B Marketplace** - Multi-role marketplace with Flutter, Kotlin and Next.js
-9. **AI-Powered Real-Time Chat** - Multi-platform AI assistant with voice interactions
-10. **AI Task Management Suite** - Multi-agent AI productivity platform
-11. **AI-Powered WhatsApp Auto-Reply System** - Autonomous WhatsApp assistant for Android
 
 ## 🚀 Getting Started
 

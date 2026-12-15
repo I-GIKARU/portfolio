@@ -219,7 +219,7 @@ export default function Home() {
                   className="grid grid-cols-3 gap-4 sm:gap-6 mb-6 sm:mb-8"
                 >
                   <div className="text-center">
-                    <div className="text-2xl sm:text-3xl font-bold text-white mb-1">11+</div>
+                    <div className="text-2xl sm:text-3xl font-bold text-white mb-1">5</div>
                     <div className="text-white/60 text-xs sm:text-sm">Major Projects</div>
                   </div>
                   <div className="text-center">
@@ -413,48 +413,6 @@ export default function Home() {
                 tags: ["Python", "Groq LLM", "FastAPI", "React 19"],
                 link: "/projects/tender-scout"
               },
-              {
-                title: "AI Data Analysis Platform",
-                description: "Advanced AI-powered data science platform with automated ML analysis, intelligent insights generation using LLMs, and comprehensive RAG-based recommendations.",
-                image: "/Data Analysis/Screenshot From 2025-09-18 13-10-16.png",
-                tags: ["FastAPI", "AI/ML", "RAG Systems"],
-                link: "/projects/data-analysis"
-              },
-              {
-                title: "AI-Powered Cybersecurity Agent",
-                description: "Enterprise-grade autonomous AI security platform with multi-agent architecture, real-time threat detection using LangGraph, and intelligent incident response (95% accuracy, 2.5s response time).",
-                image: "/AI-Cybersecurity/Screenshot From 2026-01-03 18-49-51.png",
-                tags: ["LangGraph", "Multi-Agent AI", "Autonomous Systems"],
-                link: "/projects/cybersecurity-agent"
-              },
-              {
-                title: "ShopEasy B2B Marketplace",
-                description: "Comprehensive B2B marketplace connecting retailers and suppliers across Kenya. Built web portal, Android app, and company website.",
-                image: "/shopeasy/photo_2026-01-17_10-56-49.jpg",
-                tags: ["React.js", "Kotlin", "Next.js"],
-                link: "/projects/shopeasy"
-              },
-              {
-                title: "AI-Powered Real-Time Chat",
-                description: "Multi-platform AI assistant with web interface (Next.js + FastAPI) and Android app (Kotlin + Compose) featuring voice interactions.",
-                image: "/Real-Time Chat /photo_2025-09-18_12-01-27.jpg",
-                tags: ["Next.js", "FastAPI", "Kotlin"],
-                link: "/projects/ai-chat"
-              },
-              {
-                title: "AI Task Management & Productivity Suite",
-                description: "Multi-agent AI platform built with CrewAI featuring specialized autonomous agents for code review, resume building, finance analysis, and intelligent email assistance.",
-                image: "/Task management/Smart Code Review.png",
-                tags: ["CrewAI", "Multi-Agent AI", "LLM Integration"],
-                link: "/projects/task-management"
-              },
-              {
-                title: "AI-Powered WhatsApp Auto-Reply System",
-                description: "Production-ready AI assistant that automatically responds to WhatsApp messages using true background processing with RemoteInput integration.",
-                image: "/whatsreply/photo_2026-01-13_18-50-45.jpg",
-                tags: ["Android", "Kotlin", "LangGraph", "AI"],
-                link: "/projects/whatsapp-auto-reply"
-              }
             ].map((project, index) => (
               <motion.div
                 key={index}

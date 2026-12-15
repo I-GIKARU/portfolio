@@ -24,7 +24,7 @@ const data: CaseStudyData = {
     { label: 'Role', value: 'Full-Stack Developer — backend + frontend' },
     { label: 'Backend', value: '6 FastAPI microservices, PostgreSQL, Nginx' },
     { label: 'Frontend', value: 'Next.js 16 portal with 35+ routes across two workspaces' },
-    { label: 'Deployment', value: 'AWS EC2, live at mnc.asantemeats.ca' },
+    { label: 'Deployment', value: 'AWS EC2 backend + Vercel frontend — mnc-people-hub.vercel.app' },
   ],
   featureGroups: [
     {
@@ -113,8 +113,11 @@ const data: CaseStudyData = {
       caption: 'PropertyHub — property operations for Manga Capital',
     },
   ],
-  links: [{ label: 'Visit mnc.asantemeats.ca', href: 'https://mnc.asantemeats.ca', kind: 'primary' }],
-  linksNote: 'Source code is private (client project for Manga Capital).',
+  links: [
+    { label: 'Open Staff Portal', href: 'https://mnc-people-hub.vercel.app/login', kind: 'primary' },
+    { label: 'PropertyHub Workspace', href: 'https://mnc-people-hub.vercel.app/property', kind: 'secondary' },
+  ],
+  linksNote: 'Login required. Staff and administrators use the same portal; access is role-based.',
 };
 
 export default function MncPeopleHubProject() {

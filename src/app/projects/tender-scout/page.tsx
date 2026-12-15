@@ -108,7 +108,10 @@ const data: CaseStudyData = {
       caption: 'Tender Scout brand mark from the dashboard',
     },
   ],
-  linksNote: 'Internal TBM product — source code is private.',
+  links: [
+    { label: 'Open TenderCRM', href: 'https://tendercrm-tbm.vercel.app', kind: 'primary' },
+  ],
+  linksNote: 'TenderCRM live login. Tender Scout dashboard runs on TBM\'s internal network — no public link.',
 };
 
 export default function TenderScoutProject() {

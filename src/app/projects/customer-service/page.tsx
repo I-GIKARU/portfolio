@@ -103,8 +103,12 @@ const data: CaseStudyData = {
       caption: 'Public repair tracking experience at care.tbmlimited.com',
     },
   ],
-  links: [{ label: 'Visit care.tbmlimited.com', href: 'http://care.tbmlimited.com', kind: 'primary' }],
-  linksNote: 'Source repositories are private (client project for TBM).',
+  links: [
+    { label: 'Visit Public Tracker', href: 'https://care.tbmlimited.com', kind: 'primary' },
+    { label: 'Staff Portal', href: 'https://care.tbmlimited.com/staff/login', kind: 'secondary' },
+    { label: 'Client Portal', href: 'https://care.tbmlimited.com/portal/login', kind: 'secondary' },
+  ],
+  linksNote: 'Public tracker is open to everyone. Staff and client portals require authentication.',
 };
 
 export default function CustomerServiceProject() {

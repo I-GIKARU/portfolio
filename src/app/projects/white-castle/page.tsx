@@ -116,10 +116,9 @@ const data: CaseStudyData = {
   ],
   links: [
     { label: 'Visit eldoretwhitecastle.com', href: 'https://eldoretwhitecastle.com', kind: 'primary' },
-    { label: 'Admin Dashboard on GitHub', href: 'https://github.com/Trans-Business-Machines/white-castle-admin', kind: 'github' },
-    { label: 'Public Website on GitHub', href: 'https://github.com/Trans-Business-Machines/white-castle-homepage', kind: 'github' },
+    { label: 'Staff Admin', href: 'https://admin.eldoretwhitecastle.com', kind: 'secondary' },
   ],
-  linksNote: 'Backend repository is private (client project).',
+  linksNote: 'Staff admin access is restricted to authorised motel staff.',
 };
 
 export default function WhiteCastleProject() {

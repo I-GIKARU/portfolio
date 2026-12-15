@@ -45,28 +45,20 @@ PROJECTS
 
 CHRYSOLYTE FirmControl — FastAPI • PostgreSQL • Next.js 16 • React 19 • Docker • Nginx
 Enterprise operating system for a Kenyan design-and-build firm: 7 microservices, dynamic permission-based RBAC with 8 role types, procurement 8-stage workflow, finance, people/KPI, safety & quality, design portal and a 35+ route admin portal. Live at chrysolyt.com.
-https://github.com/I-GIKARU/chrysolyte-admin
+https://chrysolyt.com | https://admin.chrysolyt.com
 
 White Castle Motel Booking Platform — FastAPI • PostgreSQL • Next.js 16 • M-Pesa workflows • Docker
 Production booking and operations platform for White Castle Motel, Eldoret: auth, bookings, payments, guests, notifications and motel services, with role-based access for 6 staff types, automated email notifications and reporting. Live at eldoretwhitecastle.com.
-https://github.com/Trans-Business-Machines/white-castle-admin
+https://eldoretwhitecastle.com | https://admin.eldoretwhitecastle.com
 
 MNCPeople & PropertyHub — FastAPI • PostgreSQL • Next.js 16 • WhatsApp Cloud API • Groq • AWS EC2
-Unified HR and property operations platform for Manga Capital: staff records, leave management, properties, units, tenants, leases, rent collection, deposits, invoices, receipts, banking, WhatsApp maintenance reporting, AI leave assistant and background jobs.
+Unified HR and property operations platform for Manga Capital: staff records, leave management, properties, units, tenants, leases, rent collection, deposits, invoices, receipts, banking, WhatsApp maintenance reporting, AI leave assistant and background jobs. Live at https://mnc-people-hub.vercel.app
 
 TBM Customer Service Platform — FastAPI • PostgreSQL • React 19 • Vite • LangChain • Groq • Meta WhatsApp Cloud API
-AI-assisted repair tracking and customer service platform: public tracker, passwordless OTP client portal, role-based staff portal, 22 SQL migrations, HTTP-only cookie JWT auth, PDF reports and a LangChain assistant with 9 database-backed tools. Live at care.tbmlimited.com.
+AI-assisted repair tracking and customer service platform: public tracker, passwordless OTP client portal, role-based staff portal, 22 SQL migrations, HTTP-only cookie JWT auth, PDF reports and a LangChain assistant with 9 database-backed tools. Live at https://care.tbmlimited.com
 
 Tender Scout & TenderCRM — Python • Playwright • httpx • Groq LLM • FastAPI • PostgreSQL • React 19
-AI procurement intelligence agent scoring 500+ EGP tenders and 120+ UNGM notices per run, uncovering 10,000+ ICT procurement-plan items months before tenders publish; paired with a bid-management CRM featuring approval-gated pipeline, document/credential vault and dynamic RBAC/ReBAC.
-
-AI-Powered Real-Time Chat Platform — Next.js • FastAPI • Kotlin • Google Gemini • WebSocket
-Multi-platform AI assistant with web and Android interfaces, real-time messaging, voice interactions and text-to-speech.
-https://github.com/I-GIKARU/AI-Chatbot-Assistant
-
-Soko Kuu E-Commerce Platform — Flutter • Firebase
-Multi-category marketplace mobile app with authentication, shopping cart and Yellow Pages-style directory.
-https://github.com/I-GIKARU/sokokuu
+AI procurement intelligence agent scoring 500+ EGP tenders and 120+ UNGM notices per run, uncovering 10,000+ ICT procurement-plan items months before tenders publish; paired with a bid-management CRM featuring approval-gated pipeline, document/credential vault and dynamic RBAC/ReBAC. TenderCRM live at https://tendercrm-tbm.vercel.app
 
 EDUCATION
 
@@ -75,11 +67,11 @@ Relevant Coursework: Software Development, Database Management, API Integration,
 
 ACHIEVEMENTS
 
-- Shipped 5 production platforms at TBM spanning construction ERP, hospitality, HR & property, customer service and procurement intelligence.
-- Designed multi-service FastAPI backends with PostgreSQL, Nginx gateways, JWT auth and dynamic RBAC.
-- Integrated LLMs, WhatsApp automation and AI assistants into real business workflows.
+- Delivered 5 production platforms across construction ERP, hospitality, HR & property, customer service and procurement intelligence.
+- Designed 7-service and 6-service FastAPI microservices architectures with PostgreSQL, Nginx and dynamic RBAC.
 - Built a 7-service enterprise platform (CHRYSOLYTE FirmControl) with 35+ permission-aware admin routes.
-- Developed an autonomous WhatsApp AI assistant reducing manual customer service workload by 80%.
+- Integrated Meta WhatsApp Cloud API, AI assistants and LLM scoring into live business workflows.
+- Automated procurement discovery and LLM scoring for 500+ tenders and 10,000+ procurement-plan items per run.
 
 VOLUNTEER EXPERIENCE
 

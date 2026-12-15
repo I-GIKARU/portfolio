@@ -114,10 +114,9 @@ const data: CaseStudyData = {
   ],
   links: [
     { label: 'Visit chrysolyt.com', href: 'https://chrysolyt.com', kind: 'primary' },
-    { label: 'Admin Portal on GitHub', href: 'https://github.com/I-GIKARU/chrysolyte-admin', kind: 'github' },
-    { label: 'Public Site on GitHub', href: 'https://github.com/I-GIKARU/chrysolyte', kind: 'github' },
+    { label: 'Admin Portal', href: 'https://admin.chrysolyt.com', kind: 'secondary' },
   ],
-  linksNote: 'Backend repository is private. The live admin portal requires authorised credentials.',
+  linksNote: 'Admin portal access is restricted to authorised staff.',
 };
 
 export default function ChrysolyteProject() {

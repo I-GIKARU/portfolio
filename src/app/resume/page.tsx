@@ -57,12 +57,6 @@ export default function Resume() {
       description:
         "AI procurement intelligence agent scraping 500+ EGP tenders, 120+ UNGM notices and 10,000+ procurement-plan items per run, scoring opportunities with Groq LLM (BID/REVIEW/SKIP), plus TenderCRM — a microservices bid workspace with vault, tasks and RBAC/ReBAC.",
     },
-    {
-      title: "AI-Powered Real-Time Chat Platform",
-      tech: "Next.js • FastAPI • Kotlin • Google Gemini • WebSocket",
-      description:
-        "Multi-platform AI assistant with web interface and Android app featuring voice interactions, WebSocket real-time messaging, speech recognition and text-to-speech.",
-    },
   ];
 
   return (
@@ -189,11 +183,11 @@ export default function Resume() {
           <h2 className="text-2xl font-bold text-blue-900 mb-4 pb-2 border-b-2 border-gray-200">Key Achievements</h2>
           <div className="bg-gray-50 p-5 rounded-lg border-l-4 border-blue-600">
             <ul className="space-y-2 text-gray-700">
-              <li>✓ Shipped 5 production platforms at TBM across construction, hospitality, HR/property, customer service and procurement</li>
-              <li>✓ Designed multi-service FastAPI backends with PostgreSQL, Nginx gateways, JWT auth and dynamic RBAC</li>
-              <li>✓ Integrated LLMs, WhatsApp automation and AI assistants into real business workflows</li>
+              <li>✓ Delivered 5 production platforms across construction ERP, hospitality, HR &amp; property, customer service and procurement intelligence</li>
+              <li>✓ Designed 7-service and 6-service FastAPI microservices architectures with PostgreSQL, Nginx and dynamic RBAC</li>
               <li>✓ Built a 7-service enterprise platform with 35+ permission-aware admin routes</li>
-              <li>✓ Developed native Android applications using Kotlin and Jetpack Compose</li>
+              <li>✓ Integrated Meta WhatsApp Cloud API, AI assistants and LLM scoring into live business workflows</li>
+              <li>✓ Automated procurement discovery and LLM scoring for 500+ tenders and 10,000+ procurement-plan items per run</li>
               <li>✓ Deployed and operated applications on AWS EC2, Docker and Nginx</li>
             </ul>
           </div>
