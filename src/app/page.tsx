@@ -193,10 +193,10 @@ export default function Home() {
                   className="mb-4 sm:mb-6"
                 >
                   <div className="text-xl sm:text-2xl text-white/90 mb-2">
-                    Full Stack & Mobile Developer
+                    Full Stack Developer
                   </div>
                   <div className="text-lg sm:text-xl text-blue-300">
-                    React • Android • AI-Powered Applications
+                    Enterprise Platforms • AI &amp; Automation • Mobile
                   </div>
                 </motion.div>
                 
@@ -206,9 +206,9 @@ export default function Home() {
                   transition={{ duration: 0.6, delay: 1.0 }}
                   className="text-base sm:text-lg text-white/70 mb-6 sm:mb-8 leading-relaxed"
                 >
-                  I build web platforms, mobile applications, and AI-powered business solutions. 
-                  Currently working on B2B marketplace systems and intelligent automation tools 
-                  that help businesses streamline their operations and improve customer engagement.
+                  I build production microservices platforms, AI-powered automation and mobile applications.
+                  Currently engineering enterprise systems at Trans Business Machines (TBM) — spanning
+                  construction operations, hospitality, HR &amp; property management and procurement intelligence.
                 </motion.p>
 
                 {/* Stats */}
@@ -219,15 +219,15 @@ export default function Home() {
                   className="grid grid-cols-3 gap-4 sm:gap-6 mb-6 sm:mb-8"
                 >
                   <div className="text-center">
-                    <div className="text-2xl sm:text-3xl font-bold text-white mb-1">5+</div>
+                    <div className="text-2xl sm:text-3xl font-bold text-white mb-1">11+</div>
                     <div className="text-white/60 text-xs sm:text-sm">Major Projects</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl sm:text-3xl font-bold text-white mb-1">8+</div>
+                    <div className="text-2xl sm:text-3xl font-bold text-white mb-1">12+</div>
                     <div className="text-white/60 text-xs sm:text-sm">Tech Stacks</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl sm:text-3xl font-bold text-white mb-1">3+</div>
+                    <div className="text-2xl sm:text-3xl font-bold text-white mb-1">4+</div>
                     <div className="text-white/60 text-xs sm:text-sm">Platforms</div>
                   </div>
                 </motion.div>
@@ -295,7 +295,7 @@ export default function Home() {
               {
                 icon: <Code className="w-8 h-8" />,
                 title: "Frontend Development",
-                skills: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "Ant Design"],
+                skills: ["React", "Next.js 16", "TypeScript", "Tailwind CSS", "shadcn/ui", "TanStack Query"],
                 color: "from-blue-600 to-cyan-600"
               },
               {
@@ -307,25 +307,25 @@ export default function Home() {
               {
                 icon: <Database className="w-8 h-8" />,
                 title: "Backend & Databases",
-                skills: ["Node.js", "FastAPI", "PostgreSQL", "MySQL", "Redis"],
+                skills: ["FastAPI", "Node.js", "PostgreSQL", "asyncpg", "Redis", "SQLite"],
                 color: "from-purple-600 to-pink-600"
               },
               {
                 icon: <Brain className="w-8 h-8" />,
                 title: "AI & Automation",
-                skills: ["LangGraph", "CrewAI", "OpenAI", "Gemini", "Business Automation"],
+                skills: ["LangChain", "LangGraph", "CrewAI", "Groq", "Gemini", "OpenAI"],
                 color: "from-orange-600 to-red-600"
               },
               {
                 icon: <Cloud className="w-8 h-8" />,
                 title: "Cloud & DevOps",
-                skills: ["AWS", "GCP", "Azure", "Docker", "Git"],
+                skills: ["AWS", "Docker", "Nginx", "GCP", "Azure", "Git"],
                 color: "from-slate-600 to-gray-600"
               },
               {
                 icon: <Globe className="w-8 h-8" />,
                 title: "Programming Languages",
-                skills: ["Python", "TypeScript", "JavaScript", "Kotlin", "Go"],
+                skills: ["Python", "TypeScript", "JavaScript", "Kotlin", "Go", "SQL"],
                 color: "from-cyan-600 to-blue-600"
               }
             ].map((category, index) => (
@@ -378,6 +378,41 @@ export default function Home() {
             className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"
           >
             {[
+              {
+                title: "CHRYSOLYTE FirmControl",
+                description: "Enterprise operating system for a Kenyan design-and-build firm — 7 FastAPI microservices, dynamic RBAC, 35+ admin routes and a public site powered by the portal media library.",
+                image: "/chrysolyte/cover.jpg",
+                tags: ["FastAPI", "Next.js 16", "PostgreSQL", "Microservices"],
+                link: "/projects/chrysolyte"
+              },
+              {
+                title: "White Castle Motel Booking Platform",
+                description: "Production booking and operations platform for 118 rooms — six FastAPI microservices, staff admin dashboard, M-Pesa payment verification and a public booking website.",
+                image: "/white-castle/cover.jpg",
+                tags: ["FastAPI", "Next.js 16", "PostgreSQL", "Microservices"],
+                link: "/projects/white-castle"
+              },
+              {
+                title: "MNCPeople & PropertyHub",
+                description: "Unified HR, leave and property operations platform for Manga Capital — six microservices, a 35-page Next.js workspace, WhatsApp tenant flows and an AI leave assistant.",
+                image: "/mnc/cover.jpg",
+                tags: ["FastAPI", "Next.js 16", "WhatsApp AI", "AWS EC2"],
+                link: "/projects/mnc-people-hub"
+              },
+              {
+                title: "TBM Customer Service Platform",
+                description: "AI-assisted repair tracking and customer service for TBM — public ticket tracker, passwordless OTP portal, staff workflows and a LangChain + Groq support assistant.",
+                image: "/customer-service/cover.jpg",
+                tags: ["FastAPI", "React 19", "LangChain + Groq", "PostgreSQL"],
+                link: "/projects/customer-service"
+              },
+              {
+                title: "Tender Scout & TenderCRM",
+                description: "AI procurement intelligence agent scraping 500+ tenders and 10,000+ procurement-plan items per run, paired with a collaborative bid-management CRM for TBM.",
+                image: "/tender-scout/cover.jpg",
+                tags: ["Python", "Groq LLM", "FastAPI", "React 19"],
+                link: "/projects/tender-scout"
+              },
               {
                 title: "AI Data Analysis Platform",
                 description: "Advanced AI-powered data science platform with automated ML analysis, intelligent insights generation using LLMs, and comprehensive RAG-based recommendations.",
@@ -513,7 +548,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="py-8 border-t border-white/10">
         <div className="container mx-auto px-6 text-center">
-          <p className="text-white/40">© 2025 Isaac Gikaru. Built with Next.js and Framer Motion.</p>
+          <p className="text-white/40">© 2026 Isaac Gikaru. Built with Next.js and Framer Motion.</p>
         </div>
       </footer>
     </div>

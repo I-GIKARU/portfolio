@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gikaru - Software Developer Resume</title>
+    <title>Isaac Gikaru - Software Developer Resume</title>
     <style>
         * {
             margin: 0;
@@ -109,9 +109,53 @@
             border-radius: 12px;
             font-size: 0.8rem;
         }
+
+        .job {
+            margin-bottom: 20px;
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 8px;
+            border-left: 4px solid #2563eb;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .job-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #1e40af;
+        }
+
+        .job-company {
+            color: #6b7280;
+            font-size: 0.95rem;
+        }
+
+        .job-period {
+            color: #6b7280;
+            font-size: 0.9rem;
+            white-space: nowrap;
+        }
+
+        .job-bullets {
+            margin: 10px 0 0 18px;
+            color: #4b5563;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .job-bullets li {
+            margin-bottom: 5px;
+        }
         
         .project {
-            margin-bottom: 25px;
+            margin-bottom: 20px;
             padding: 20px;
             background: #f8fafc;
             border-radius: 8px;
@@ -176,8 +220,8 @@
     <div class="container">
         <!-- Header -->
         <div class="header">
-            <h1 class="name">GIKARU</h1>
-            <p class="title">Full-Stack Developer | AI/ML Engineer | Cloud Architect</p>
+            <h1 class="name">ISAAC GIKARU</h1>
+            <p class="title">Full-Stack Developer | AI &amp; Automation Engineer</p>
             <div class="contact">
                 <div class="contact-item">
                     <span>📧</span>
@@ -191,6 +235,10 @@
                     <span>🔗</span>
                     <span>github.com/I-GIKARU</span>
                 </div>
+                <div class="contact-item">
+                    <span>📍</span>
+                    <span>Kenya</span>
+                </div>
             </div>
         </div>
 
@@ -198,11 +246,12 @@
         <div class="section">
             <h2 class="section-title">Professional Summary</h2>
             <p class="summary">
-                Innovative Software Developer and Moringa School graduate with expertise in full-stack development, 
-                AI/ML engineering, and cloud architecture. Proven track record of building scalable, production-ready 
-                applications across multiple platforms including web, mobile, and cloud infrastructure. Specialized in 
-                creating AI-powered solutions, multi-platform applications, and comprehensive productivity tools that 
-                solve real-world problems.
+                Full Stack Developer with hands-on experience building production microservices platforms,
+                AI-powered automation and mobile applications. Currently engineering enterprise systems at
+                Trans Business Machines (TBM) across construction operations, hospitality, HR &amp; property
+                management, customer service and procurement intelligence. Skilled in FastAPI, Next.js,
+                PostgreSQL, React, Python, TypeScript and Kotlin, with a strong focus on scalable architecture,
+                security and practical business impact.
             </p>
         </div>
 
@@ -211,25 +260,39 @@
             <h2 class="section-title">Technical Skills</h2>
             <div class="skills-grid">
                 <div class="skill-category">
-                    <h4>Frontend & Web</h4>
+                    <h4>Backend &amp; Data</h4>
                     <div class="skill-tags">
-                        <span class="skill-tag">React</span>
-                        <span class="skill-tag">Next.js</span>
-                        <span class="skill-tag">TypeScript</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">Tailwind CSS</span>
-                        <span class="skill-tag">Vite</span>
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">asyncpg</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">JWT</span>
+                        <span class="skill-tag">SQLite</span>
+                        <span class="skill-tag">Redis</span>
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h4>Backend & APIs</h4>
+                    <h4>Frontend &amp; Web</h4>
                     <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">FastAPI</span>
-                        <span class="skill-tag">Flask</span>
-                        <span class="skill-tag">Go</span>
-                        <span class="skill-tag">Gin</span>
-                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Next.js 16</span>
+                        <span class="skill-tag">React 19</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">shadcn/ui</span>
+                        <span class="skill-tag">TanStack Query</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>AI &amp; Automation</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">LangChain</span>
+                        <span class="skill-tag">LangGraph</span>
+                        <span class="skill-tag">CrewAI</span>
+                        <span class="skill-tag">Groq</span>
+                        <span class="skill-tag">OpenAI</span>
+                        <span class="skill-tag">Gemini</span>
+                        <span class="skill-tag">Playwright</span>
                     </div>
                 </div>
                 <div class="skill-category">
@@ -240,52 +303,120 @@
                         <span class="skill-tag">Kotlin</span>
                         <span class="skill-tag">Jetpack Compose</span>
                         <span class="skill-tag">Android SDK</span>
+                        <span class="skill-tag">Firebase</span>
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h4>AI & Machine Learning</h4>
+                    <h4>Cloud &amp; DevOps</h4>
                     <div class="skill-tags">
-                        <span class="skill-tag">Google Gemini</span>
-                        <span class="skill-tag">Scikit-learn</span>
-                        <span class="skill-tag">Pandas</span>
-                        <span class="skill-tag">NumPy</span>
-                        <span class="skill-tag">Matplotlib</span>
-                        <span class="skill-tag">Plotly</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h4>Cloud & DevOps</h4>
-                    <div class="skill-tags">
-                        <span class="skill-tag">AWS</span>
-                        <span class="skill-tag">Google Cloud</span>
+                        <span class="skill-tag">AWS EC2</span>
                         <span class="skill-tag">Docker</span>
                         <span class="skill-tag">Nginx</span>
+                        <span class="skill-tag">Google Cloud</span>
                         <span class="skill-tag">Git</span>
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h4>Databases</h4>
+                    <h4>Systems &amp; Security</h4>
                     <div class="skill-tags">
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">Firebase</span>
-                        <span class="skill-tag">Room Database</span>
-                        <span class="skill-tag">SQLite</span>
+                        <span class="skill-tag">Microservices</span>
+                        <span class="skill-tag">Dynamic RBAC</span>
+                        <span class="skill-tag">API Gateways</span>
+                        <span class="skill-tag">OTP Auth</span>
+                        <span class="skill-tag">Audit Logging</span>
                     </div>
                 </div>
+            </div>
+        </div>
+
+        <!-- Experience -->
+        <div class="section">
+            <h2 class="section-title">Experience</h2>
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <h3 class="job-title">Full Stack Developer</h3>
+                        <p class="job-company">Trans Business Machines (TBM) · Kenya</p>
+                    </div>
+                    <span class="job-period">2026 – Present</span>
+                </div>
+                <ul class="job-bullets">
+                    <li>Built CHRYSOLYTE FirmControl — a 7-service FastAPI microservices platform with dynamic RBAC, project-scoped JWTs and a 35+ route Next.js 16 admin portal for a design-and-build firm.</li>
+                    <li>Engineered the White Castle Motel booking platform — 6 FastAPI microservices, M-Pesa/bank payment verification, guest compliance and a public booking website for 118 rooms.</li>
+                    <li>Built MNCPeople + PropertyHub — a unified HR, leave and property operations platform with six microservices, WhatsApp automation, an AI leave assistant and R2 document storage.</li>
+                    <li>Developed the TBM Customer Service Platform — AI-assisted repair tracking with passwordless OTP portals, Meta WhatsApp Cloud API notifications and a LangChain + Groq support assistant.</li>
+                    <li>Created Tender Scout &amp; TenderCRM — an AI procurement intelligence agent scoring 500+ tenders per run plus a collaborative bid-management CRM with document vault and RBAC.</li>
+                </ul>
+            </div>
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <h3 class="job-title">Frontend &amp; Mobile Developer</h3>
+                        <p class="job-company">ShopEasy Technologies · Kenya</p>
+                    </div>
+                    <span class="job-period">2025 – Present</span>
+                </div>
+                <ul class="job-bullets">
+                    <li>Developed web platform connecting retailers and suppliers across Kenya's supply chain ecosystem.</li>
+                    <li>Built an Android app for the B2B marketplace enabling businesses to order products and manage inventory.</li>
+                    <li>Created company website, multi-role dashboards and secure authentication and payment flows.</li>
+                </ul>
             </div>
         </div>
 
         <!-- Featured Projects -->
         <div class="section">
             <h2 class="section-title">Featured Projects</h2>
-            
+
             <div class="project">
-                <h3 class="project-title">Soko Kuu - E-Commerce Platform</h3>
-                <p class="project-tech">Flutter • Firebase • Google Auth • Push Notifications</p>
+                <h3 class="project-title">CHRYSOLYTE FirmControl</h3>
+                <p class="project-tech">FastAPI • PostgreSQL • Next.js 16 • React 19 • Docker • Nginx</p>
                 <p class="project-description">
-                    Multi-category marketplace mobile application featuring products, services, houses, and rides. 
-                    Implemented Google Sign-in authentication, shopping cart functionality, payment integration, 
-                    and real-time push notifications using Firebase ecosystem.
+                    Enterprise operating system for a Kenyan design-and-build firm: 7 FastAPI microservices,
+                    schema-per-service PostgreSQL, dynamic permission-based RBAC with project-scoped JWTs,
+                    procurement, finance, people/KPI and a 35+ route admin portal. Live at chrysolyt.com.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3 class="project-title">White Castle Motel Booking Platform</h3>
+                <p class="project-tech">FastAPI • PostgreSQL • Next.js 16 • M-Pesa workflows • Docker</p>
+                <p class="project-description">
+                    Production booking and operations platform for White Castle Motel, Eldoret: 6 microservices
+                    covering bookings, payments, guests, notifications, motel operations and auth, plus a
+                    role-based staff dashboard and public booking site at eldoretwhitecastle.com.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3 class="project-title">MNCPeople &amp; PropertyHub</h3>
+                <p class="project-tech">FastAPI • PostgreSQL • Next.js 16 • WhatsApp Cloud API • Groq • AWS EC2</p>
+                <p class="project-description">
+                    Unified HR, leave and property operations platform for Manga Capital: six microservices,
+                    Kenya Employment Act leave management, properties/tenants/leases/rent, WhatsApp tenant
+                    maintenance reporting, an AI leave assistant and background notification jobs.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3 class="project-title">TBM Customer Service Platform</h3>
+                <p class="project-tech">FastAPI • PostgreSQL • React 19 • Vite • LangChain • Groq • Meta WhatsApp Cloud API</p>
+                <p class="project-description">
+                    AI-assisted repair tracking and customer service for TBM: public ticket tracker,
+                    passwordless OTP client portal via WhatsApp/email, staff portal, 22 SQL migrations,
+                    PDF reporting and a LangChain + Groq assistant with 9 database-backed tools. Deployed at
+                    care.tbmlimited.com.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3 class="project-title">Tender Scout &amp; TenderCRM</h3>
+                <p class="project-tech">Python • Playwright • httpx • Groq LLM • FastAPI • PostgreSQL • React 19</p>
+                <p class="project-description">
+                    AI procurement intelligence agent scraping 500+ EGP tenders, 120+ UNGM notices and
+                    10,000+ procurement-plan items per run, scoring opportunities with Groq LLM
+                    (BID/REVIEW/SKIP), plus TenderCRM — a microservices bid workspace with vault, tasks and
+                    RBAC/ReBAC.
                 </p>
             </div>
 
@@ -293,39 +424,8 @@
                 <h3 class="project-title">AI-Powered Real-Time Chat Platform</h3>
                 <p class="project-tech">Next.js • FastAPI • Kotlin • Google Gemini • WebSocket</p>
                 <p class="project-description">
-                    Multi-platform AI assistant with web interface and Android app featuring voice interactions. 
-                    Built with WebSocket real-time messaging, speech recognition, text-to-speech capabilities, 
-                    and Google Gemini AI integration for intelligent responses.
-                </p>
-            </div>
-
-            <div class="project">
-                <h3 class="project-title">AI Task Management & Productivity Suite</h3>
-                <p class="project-tech">FastAPI • Google Gemini • Multi-Agent AI • Microservices</p>
-                <p class="project-description">
-                    Multi-agent AI platform featuring specialized agents for code review, resume building, 
-                    finance analysis, and email assistance. Implemented microservices architecture with 
-                    FastAPI and Google Gemini AI for domain-specific productivity solutions.
-                </p>
-            </div>
-
-            <div class="project">
-                <h3 class="project-title">Real Estate Rental Platform</h3>
-                <p class="project-tech">Go • React • Flutter • PostgreSQL • M-Pesa API</p>
-                <p class="project-description">
-                    Full-stack property management system with Go backend, React frontend, and Flutter mobile app. 
-                    Integrated M-Pesa payment system, JWT authentication, and comprehensive property management 
-                    features specifically designed for the Kenyan market.
-                </p>
-            </div>
-
-            <div class="project">
-                <h3 class="project-title">AI Data Analysis Platform</h3>
-                <p class="project-tech">FastAPI • Next.js • Machine Learning • Data Visualization</p>
-                <p class="project-description">
-                    Full-stack data science platform with drag-and-drop CSV upload, automated data cleaning, 
-                    machine learning analysis, advanced visualizations, and AI-powered insights generation 
-                    using Google Gemini AI.
+                    Multi-platform AI assistant with web interface and Android app featuring voice interactions,
+                    WebSocket real-time messaging, speech recognition and text-to-speech.
                 </p>
             </div>
         </div>
@@ -335,9 +435,9 @@
             <h2 class="section-title">Education</h2>
             <div class="education">
                 <h3 class="education-title">Software Development</h3>
-                <p class="education-school">Moringa School</p>
+                <p class="education-school">Moringa School — Completed August 2025</p>
                 <p class="education-description">
-                    Comprehensive software development program covering full-stack web development, 
+                    Comprehensive software development program covering full-stack web development,
                     mobile application development, database management, and modern software engineering practices.
                 </p>
             </div>
@@ -348,12 +448,12 @@
             <h2 class="section-title">Key Achievements</h2>
             <div style="background: #f8fafc; padding: 20px; border-radius: 8px; border-left: 4px solid #2563eb;">
                 <ul style="list-style: none; padding: 0;">
-                    <li style="margin-bottom: 10px; color: #4b5563;">✓ Built 5+ production-ready applications across multiple platforms</li>
-                    <li style="margin-bottom: 10px; color: #4b5563;">✓ Integrated advanced AI capabilities using Google Gemini in multiple projects</li>
-                    <li style="margin-bottom: 10px; color: #4b5563;">✓ Developed multi-agent AI systems for productivity automation</li>
-                    <li style="margin-bottom: 10px; color: #4b5563;">✓ Implemented payment systems including M-Pesa API integration</li>
-                    <li style="margin-bottom: 10px; color: #4b5563;">✓ Created cross-platform applications (Web, Mobile, Desktop)</li>
-                    <li style="color: #4b5563;">✓ Deployed applications on cloud platforms (AWS, Google Cloud)</li>
+                    <li style="margin-bottom: 10px; color: #4b5563;">✓ Shipped 5 production platforms at TBM across construction, hospitality, HR/property, customer service and procurement</li>
+                    <li style="margin-bottom: 10px; color: #4b5563;">✓ Designed multi-service FastAPI backends with PostgreSQL, Nginx gateways, JWT auth and dynamic RBAC</li>
+                    <li style="margin-bottom: 10px; color: #4b5563;">✓ Integrated LLMs, WhatsApp automation and AI assistants into real business workflows</li>
+                    <li style="margin-bottom: 10px; color: #4b5563;">✓ Built a 7-service enterprise platform with 35+ permission-aware admin routes</li>
+                    <li style="margin-bottom: 10px; color: #4b5563;">✓ Developed native Android applications using Kotlin and Jetpack Compose</li>
+                    <li style="color: #4b5563;">✓ Deployed and operated applications on AWS EC2, Docker and Nginx</li>
                 </ul>
             </div>
         </div>

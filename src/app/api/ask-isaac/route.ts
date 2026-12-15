@@ -40,6 +40,11 @@ ${resumeData.education.description}
 SUMMARY:
 ${resumeData.summary}
 
+EXPERIENCE:
+${resumeData.experience.map(job =>
+  `${job.title} at ${job.company} (${job.period}, ${job.location}):\n${job.responsibilities.map(r => `- ${r}`).join('\n')}`
+).join('\n\n')}
+
 TECHNICAL SKILLS:
 ${Object.entries(resumeData.skills).map(([category, skills]) => 
   `${category}: ${skills.join(', ')}`

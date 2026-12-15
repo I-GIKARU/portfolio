@@ -1,12 +1,12 @@
 # Isaac Gikaru - Portfolio Website
 
-🚀 Modern portfolio website showcasing full-stack development, AI/ML engineering, and mobile development expertise. Built with Next.js, TypeScript, and integrated with Google Gemini AI for an interactive assistant experience.
+🚀 Modern portfolio website showcasing full-stack development, enterprise microservices, AI/ML engineering, and mobile development expertise. Built with Next.js, TypeScript, and integrated with Google Gemini AI for an interactive assistant experience.
 
 ## ✨ Features
 
 - **Interactive AI Assistant** - Chat with Assistant Isaac powered by Google Gemini AI
 - **Responsive Design** - Optimized for mobile, tablet, and desktop
-- **Modern Tech Stack** - Next.js 15, TypeScript, Tailwind CSS, Framer Motion
+- **Modern Tech Stack** - Next.js 16, TypeScript, Tailwind CSS, Framer Motion
 - **Dynamic Content** - Projects and resume data dynamically loaded
 - **Professional Resume** - Downloadable PDF format
 
@@ -27,11 +27,17 @@ The portfolio features an intelligent AI assistant that can answer questions abo
 
 ## 📱 Projects Showcased
 
-1. **AI Data Analysis Platform** - Full-stack data science platform with ML analysis
-2. **Soko Kuu E-Commerce Platform** - Multi-category marketplace with Flutter & Firebase
-3. **AI-Powered Real-Time Chat** - Multi-platform AI assistant with voice interactions
-4. **AI Task Management Suite** - Multi-agent AI platform with specialized agents
-5. **Real Estate Rental Platform** - Full-stack property management with M-Pesa integration
+1. **CHRYSOLYTE FirmControl** - 7-service microservices construction ERP with dynamic RBAC and Next.js 16 portal
+2. **White Castle Motel Booking Platform** - 6-service hospitality booking and operations platform
+3. **MNCPeople & PropertyHub** - Unified HR, leave and property management platform with WhatsApp AI
+4. **TBM Customer Service Platform** - AI-assisted repair tracking with OTP portals and LangChain assistant
+5. **Tender Scout & TenderCRM** - AI procurement intelligence agent and bid-management CRM
+6. **AI Data Analysis Platform** - Full-stack data science platform with ML analysis
+7. **AI-Powered Cybersecurity Agent** - Multi-agent autonomous security platform with LangGraph
+8. **ShopEasy B2B Marketplace** - Multi-role marketplace with Flutter, Kotlin and Next.js
+9. **AI-Powered Real-Time Chat** - Multi-platform AI assistant with voice interactions
+10. **AI Task Management Suite** - Multi-agent AI productivity platform
+11. **AI-Powered WhatsApp Auto-Reply System** - Autonomous WhatsApp assistant for Android
 
 ## 🚀 Getting Started
 

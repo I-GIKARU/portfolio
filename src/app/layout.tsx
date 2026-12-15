@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Isaac Gikaru - Full-Stack Developer",
-  description: "Full-Stack Developer, AI/ML Engineer, and Cloud Architect specializing in modern web and mobile applications.",
+  description: "Full Stack Developer building enterprise microservices platforms, AI-powered automation and mobile applications.",
 };
 
 export default function RootLayout({
