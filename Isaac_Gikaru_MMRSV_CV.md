@@ -1,6 +1,6 @@
 Isaac Gikaru
 Full Stack Developer | AI & Automation Engineer
-+254 743 335 552 | aizohgikaru@gmail.com | www.linkedin.com/in/isaac-gikaru/ | https://github.com/I-GIKARU | Kenya
++254 743 335 552 | aizohgikaru@gmail.com | www.linkedin.com/in/isaac-gikaru/ | https://github.com/I-GIKARU | https://portfolio-itqm.vercel.app/ | Kenya
 
 SUMMARY
 

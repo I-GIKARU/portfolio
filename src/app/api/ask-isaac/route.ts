@@ -31,6 +31,7 @@ Name: ${resumeData.personalInfo.name}
 Email: ${resumeData.personalInfo.email}
 Phone: ${resumeData.personalInfo.phone}
 GitHub: ${resumeData.personalInfo.github}
+Portfolio: ${resumeData.personalInfo.portfolio}
 Location: ${resumeData.personalInfo.location}
 
 EDUCATION:

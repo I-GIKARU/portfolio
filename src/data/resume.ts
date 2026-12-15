@@ -5,7 +5,7 @@ export const resumeData = {
     phone: "+254 743 335 552",
     github: "github.com/I-GIKARU",
     linkedin: "linkedin.com/in/isaac-gikaru",
-    portfolio: "portfolio-six-pi-34.vercel.app",
+    portfolio: "https://portfolio-itqm.vercel.app/",
     location: "Kenya"
   },
 

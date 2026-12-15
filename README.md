@@ -52,7 +52,7 @@ npm run dev
 
 ## 🌐 Live Demo
 
-Visit the live portfolio: [Coming Soon - Deploying to Vercel]
+Visit the live portfolio: [portfolio-itqm.vercel.app](https://portfolio-itqm.vercel.app/)
 
 ## 📧 Contact
 

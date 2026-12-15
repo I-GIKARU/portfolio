@@ -487,6 +487,17 @@ export default function Home() {
                   <Github className="w-5 h-5 sm:w-6 sm:h-6 text-blue-400" />
                   <span className="text-base sm:text-lg break-all">github.com/I-GIKARU</span>
                 </div>
+                <div className="flex items-center justify-center space-x-2 sm:space-x-3">
+                  <Globe className="w-5 h-5 sm:w-6 sm:h-6 text-blue-400" />
+                  <a
+                    href="https://portfolio-itqm.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-base sm:text-lg break-all hover:text-blue-300 transition-colors"
+                  >
+                    portfolio-itqm.vercel.app
+                  </a>
+                </div>
               </div>
             </div>
             

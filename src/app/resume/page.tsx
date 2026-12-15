@@ -69,6 +69,12 @@ export default function Resume() {
               <span>github.com/I-GIKARU</span>
             </div>
             <div className="flex items-center gap-2">
+              <span>🌐</span>
+              <a href="https://portfolio-itqm.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-blue-700 hover:underline">
+                portfolio-itqm.vercel.app
+              </a>
+            </div>
+            <div className="flex items-center gap-2">
               <span>📍</span>
               <span>Kenya</span>
             </div>
