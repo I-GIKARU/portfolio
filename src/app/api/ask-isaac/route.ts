@@ -34,8 +34,10 @@ GitHub: ${resumeData.personalInfo.github}
 Location: ${resumeData.personalInfo.location}
 
 EDUCATION:
-${resumeData.education.institution} - ${resumeData.education.program}
-${resumeData.education.description}
+${resumeData.education.map(edu =>
+  `${edu.institution} - ${edu.program} (${edu.period})
+${edu.description}`
+).join('\n\n')}
 
 SUMMARY:
 ${resumeData.summary}

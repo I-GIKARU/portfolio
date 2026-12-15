@@ -157,13 +157,29 @@ export default function Resume() {
         {/* Education */}
         <div className="mb-8">
           <h2 className="text-2xl font-bold text-blue-900 mb-4 pb-2 border-b-2 border-gray-200">Education</h2>
-          <div className="bg-gray-50 p-5 rounded-lg border-l-4 border-blue-600">
-            <h3 className="text-lg font-bold text-blue-900">Software Development</h3>
-            <p className="text-gray-600 mb-2">Moringa School — Completed August 2025</p>
-            <p className="text-gray-700">
-              Comprehensive software development program covering full-stack web development,
-              mobile application development, database management, and modern software engineering practices.
-            </p>
+          <div className="space-y-4">
+            <div className="bg-gray-50 p-5 rounded-lg border-l-4 border-blue-600">
+              <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 mb-1">
+                <h3 className="text-lg font-bold text-blue-900">National Diploma in Information Communication Technology</h3>
+                <span className="text-sm text-gray-600 whitespace-nowrap">2021 – 2024</span>
+              </div>
+              <p className="text-gray-600 mb-2">The Nyeri National Polytechnic · Kenya</p>
+              <p className="text-gray-700">
+                Diploma covering programming, web development, database management, computer networks,
+                computer hardware, and systems analysis and design.
+              </p>
+            </div>
+            <div className="bg-gray-50 p-5 rounded-lg border-l-4 border-blue-600">
+              <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 mb-1">
+                <h3 className="text-lg font-bold text-blue-900">Full Stack Software Development</h3>
+                <span className="text-sm text-gray-600 whitespace-nowrap">Completed August 2025</span>
+              </div>
+              <p className="text-gray-600 mb-2">Moringa School · Kenya</p>
+              <p className="text-gray-700">
+                Comprehensive software development program covering full-stack web development,
+                database management, API integration, and modern software engineering practices.
+              </p>
+            </div>
           </div>
         </div>
 

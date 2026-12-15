@@ -48,7 +48,12 @@ AI procurement intelligence agent scoring 500+ EGP tenders and 120+ UNGM notices
 
 EDUCATION
 
+The Nyeri National Polytechnic | National Diploma in Information Communication Technology
+2021 – 2024 | Kenya
+Relevant Coursework: Programming, Web Development, Database Management, Computer Networks, Computer Hardware, Systems Analysis & Design
+
 Moringa School | Software Engineering Program — Completed August 2025
+Full Stack Software Development Certification
 Relevant Coursework: Software Development, Database Management, API Integration, UI/UX Design, Software Testing, Version Control, Agile Development
 
 ACHIEVEMENTS

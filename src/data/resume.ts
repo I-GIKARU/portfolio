@@ -9,11 +9,20 @@ export const resumeData = {
     location: "Kenya"
   },
 
-  education: {
-    institution: "Moringa School",
-    program: "Software Development",
-    description: "Comprehensive software development program covering full-stack web development, mobile application development, database management, and modern software engineering practices."
-  },
+  education: [
+    {
+      institution: "The Nyeri National Polytechnic",
+      program: "National Diploma in Information Communication Technology",
+      period: "2021 – 2024",
+      description: "Diploma covering programming, web development, database management, computer networks, computer hardware and systems analysis and design."
+    },
+    {
+      institution: "Moringa School",
+      program: "Full Stack Software Development",
+      period: "Completed August 2025",
+      description: "Comprehensive software development program covering full-stack web development, mobile application development, database management, and modern software engineering practices."
+    }
+  ],
 
   summary: "Full Stack Developer with hands-on experience building production microservices platforms and AI-powered automation. Currently engineering enterprise systems at Trans Business Machines (TBM) across construction operations, hospitality, HR & property management and procurement intelligence. Skilled in FastAPI, Next.js, PostgreSQL, React, Python and TypeScript, with a strong focus on scalable architecture, security and practical business impact.",
 
