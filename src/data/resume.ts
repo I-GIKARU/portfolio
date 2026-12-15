@@ -27,36 +27,10 @@ export const resumeData = {
         "Built CHRYSOLYTE FirmControl — a 7-service FastAPI microservices platform with dynamic RBAC, project-scoped JWTs and a 35+ route Next.js 16 admin portal for a design-and-build firm",
         "Engineered the White Castle Motel booking platform — 6 FastAPI microservices, M-Pesa/bank payment verification, guest compliance and a public booking website for 118 rooms",
         "Built MNCPeople + PropertyHub — a unified HR, leave and property operations platform with six microservices, WhatsApp automation, an AI leave assistant and Cloudflare R2 document storage",
-        "Developed the TBM Customer Service Platform — an AI-assisted repair tracking system with passwordless OTP portals, Meta WhatsApp Cloud API notifications and a LangChain + Groq support assistant",
+        "Developed the TBM Customer Service Platform — an AI-assisted repair tracking system with passwordless OTP portals, WhatsApp automation via the Meta WhatsApp Cloud API and a 24/7 LangChain + Groq support assistant",
         "Created Tender Scout & TenderCRM — an AI procurement intelligence agent scoring 500+ tenders per run plus a collaborative bid-management CRM with document vault and RBAC"
       ]
     },
-    {
-      title: "Frontend & Mobile Developer",
-      company: "ShopEasy Technologies",
-      location: "Kenya",
-      period: "2025 – Present",
-      responsibilities: [
-        "Developed web platform connecting retailers and suppliers across Kenya's supply chain ecosystem",
-        "Built mobile application for B2B marketplace enabling businesses to order products and manage inventory",
-        "Created company website showcasing platform capabilities and business solutions",
-        "Designed user-friendly dashboards for different business roles (suppliers, retailers, administrators)",
-        "Implemented secure user authentication, order processing, and payment systems across all platforms"
-      ]
-    },
-    {
-      title: "Business Automation Specialist",
-      company: "Autonomous AI Systems Development",
-      location: "Kenya",
-      period: "2025 – Present",
-      responsibilities: [
-        "Developed intelligent WhatsApp assistant that automatically responds to customer inquiries 24/7",
-        "Built AI system that understands business context and generates appropriate responses for real estate and e-commerce",
-        "Created mobile app that monitors incoming messages and sends professional replies without human intervention",
-        "Implemented smart filtering system ensuring only high-quality responses are sent automatically",
-        "Deployed business automation solution reducing manual customer service workload by 80%"
-      ]
-    }
   ],
 
   skills: {
@@ -112,13 +86,13 @@ export const resumeData = {
     {
       title: "TBM Customer Service Platform",
       technologies: ["FastAPI", "Python", "PostgreSQL", "React 19", "Vite", "TypeScript", "LangChain", "Groq", "Meta WhatsApp Cloud API", "ReportLab"],
-      description: "AI-assisted repair tracking and customer service platform for TBM — public ticket tracking, passwordless OTP client portal, role-based staff workflows and a LangChain-powered support assistant.",
+      description: "AI-assisted repair tracking and customer service platform for TBM — public ticket tracking, passwordless OTP client portal, role-based staff workflows, WhatsApp automation via the Meta WhatsApp Cloud API and a 24/7 LangChain + Groq support assistant.",
       link: "/projects/customer-service",
       live: "https://care.tbmlimited.com",
       features: [
         "Ticket lifecycle with events audit trail, media uploads, feedback and warranty tracking",
         "Public tracker plus passwordless client portal using OTP via WhatsApp and email",
-        "LangChain + Groq assistant with 9 database-backed tools for ticket and warranty questions",
+        "24/7 LangChain + Groq assistant with 9 database-backed tools for ticket and warranty questions",
         "22 SQL migrations, HTTP-only cookie JWT auth, refresh rotation and PDF reports"
       ]
     },

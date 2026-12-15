@@ -24,22 +24,8 @@ Full Stack Developer | Trans Business Machines (TBM)
 - Built CHRYSOLYTE FirmControl — a 7-service FastAPI microservices platform with dynamic RBAC, project-scoped JWTs, schema-per-service PostgreSQL and a 35+ route Next.js 16 admin portal for a design-and-build firm.
 - Engineered the White Castle Motel booking platform — 6 FastAPI microservices, M-Pesa/bank payment verification, guest compliance, housekeeping/catering workflows and a public booking website for 118 rooms.
 - Built MNCPeople + PropertyHub — a unified HR, leave and property operations platform with six microservices, Kenya Employment Act leave rules, WhatsApp tenant workflows, an AI leave assistant and Cloudflare R2 document storage.
-- Developed the TBM Customer Service Platform — AI-assisted repair tracking with public tracker, passwordless OTP client portal via WhatsApp/email, Staff portal, PDF reporting and a LangChain + Groq assistant with 9 database-backed tools.
+- Developed the TBM Customer Service Platform — AI-assisted repair tracking with public tracker, passwordless OTP client portal, staff portal, PDF reporting, WhatsApp automation via the Meta WhatsApp Cloud API and a 24/7 LangChain + Groq support assistant with 9 database-backed tools.
 - Created Tender Scout & TenderCRM — an AI procurement intelligence agent scraping 500+ tenders, 120+ UN notices and 10,000+ procurement-plan items per run with LLM scoring, plus a collaborative bid-management CRM with document vault, tasks and RBAC/ReBAC.
-
-Frontend & Mobile Developer | ShopEasy Technologies
-2025 – Present | Kenya
-
-- Developed a web platform connecting retailers and suppliers across Kenya's supply chain ecosystem.
-- Built an Android B2B marketplace app for ordering products and managing inventory.
-- Delivered multi-role dashboards and secure authentication and payment flows.
-
-Business Automation Specialist | Autonomous AI Systems Development
-2025 – Present | Kenya
-
-- Built an autonomous WhatsApp AI assistant that responds to customer inquiries 24/7 with business context.
-- Implemented smart confidence filtering to ensure only high-quality replies are sent automatically.
-- Deployed automation that reduced manual customer service workload by 80%.
 
 PROJECTS
 
@@ -55,7 +41,7 @@ MNCPeople & PropertyHub — FastAPI • PostgreSQL • Next.js 16 • WhatsApp C
 Unified HR and property operations platform for Manga Capital: staff records, leave management, properties, units, tenants, leases, rent collection, deposits, invoices, receipts, banking, WhatsApp maintenance reporting, AI leave assistant and background jobs. Live at https://mnc-people-hub.vercel.app
 
 TBM Customer Service Platform — FastAPI • PostgreSQL • React 19 • Vite • LangChain • Groq • Meta WhatsApp Cloud API
-AI-assisted repair tracking and customer service platform: public tracker, passwordless OTP client portal, role-based staff portal, 22 SQL migrations, HTTP-only cookie JWT auth, PDF reports and a LangChain assistant with 9 database-backed tools. Live at https://care.tbmlimited.com
+AI-assisted repair tracking and customer service platform: public tracker, passwordless OTP client portal, role-based staff portal, 22 SQL migrations, HTTP-only cookie JWT auth, PDF reports, WhatsApp automation via the Meta WhatsApp Cloud API and a 24/7 LangChain + Groq support assistant with 9 database-backed tools. Live at https://care.tbmlimited.com
 
 Tender Scout & TenderCRM — Python • Playwright • httpx • Groq LLM • FastAPI • PostgreSQL • React 19
 AI procurement intelligence agent scoring 500+ EGP tenders and 120+ UNGM notices per run, uncovering 10,000+ ICT procurement-plan items months before tenders publish; paired with a bid-management CRM featuring approval-gated pipeline, document/credential vault and dynamic RBAC/ReBAC. TenderCRM live at https://tendercrm-tbm.vercel.app

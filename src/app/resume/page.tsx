@@ -9,19 +9,8 @@ export default function Resume() {
         "Built CHRYSOLYTE FirmControl — a 7-service FastAPI microservices platform with dynamic RBAC, project-scoped JWTs and a 35+ route Next.js 16 admin portal for a design-and-build firm.",
         "Engineered the White Castle Motel booking platform — 6 FastAPI microservices, M-Pesa/bank payment verification, guest compliance and a public booking website for 118 rooms.",
         "Built MNCPeople + PropertyHub — a unified HR, leave and property operations platform with six microservices, WhatsApp automation, an AI leave assistant and R2 document storage.",
-        "Developed the TBM Customer Service Platform — AI-assisted repair tracking with passwordless OTP portals, Meta WhatsApp Cloud API notifications and a LangChain + Groq support assistant.",
+        "Developed the TBM Customer Service Platform — AI-assisted repair tracking with passwordless OTP portals, WhatsApp automation via the Meta WhatsApp Cloud API and a 24/7 LangChain + Groq support assistant.",
         "Created Tender Scout & TenderCRM — an AI procurement intelligence agent scoring 500+ tenders per run plus a collaborative bid-management CRM with document vault and RBAC.",
-      ],
-    },
-    {
-      title: "Frontend & Mobile Developer",
-      company: "ShopEasy Technologies",
-      period: "2025 – Present",
-      location: "Kenya",
-      bullets: [
-        "Developed web platform connecting retailers and suppliers across Kenya's supply chain ecosystem.",
-        "Built an Android app for the B2B marketplace enabling businesses to order products and manage inventory.",
-        "Created company website, multi-role dashboards and secure authentication and payment flows.",
       ],
     },
   ];
@@ -49,7 +38,7 @@ export default function Resume() {
       title: "TBM Customer Service Platform",
       tech: "FastAPI • PostgreSQL • React 19 • Vite • LangChain • Groq • Meta WhatsApp Cloud API",
       description:
-        "AI-assisted repair tracking and customer service for TBM: public ticket tracker, passwordless OTP client portal via WhatsApp/email, staff portal, 22 SQL migrations, PDF reporting and a LangChain + Groq assistant with 9 database-backed tools. Deployed at care.tbmlimited.com.",
+        "AI-assisted repair tracking and customer service for TBM: public ticket tracker, passwordless OTP client portal, staff portal, 22 SQL migrations, PDF reporting, WhatsApp automation via the Meta WhatsApp Cloud API and a 24/7 LangChain + Groq support assistant with 9 database-backed tools. Deployed at care.tbmlimited.com.",
     },
     {
       title: "Tender Scout & TenderCRM",
