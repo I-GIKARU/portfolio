@@ -4,17 +4,17 @@ Full Stack Developer | AI & Automation Engineer
 
 SUMMARY
 
-Full Stack Developer with hands-on experience building production microservices platforms, AI-powered automation and mobile applications. Currently engineering enterprise systems at Trans Business Machines (TBM) across construction operations, hospitality, HR & property management, customer service and procurement intelligence. Skilled in FastAPI, Next.js, PostgreSQL, React, Python, TypeScript and Kotlin, with a strong focus on scalable architecture, security and practical business impact.
+Full Stack Developer with hands-on experience building production microservices platforms and AI-powered automation. Currently engineering enterprise systems at Trans Business Machines (TBM) across construction operations, hospitality, HR & property management, customer service and procurement intelligence. Skilled in FastAPI, Next.js, PostgreSQL, React, Python and TypeScript, with a strong focus on scalable architecture, security and practical business impact.
 
 SKILLS
 
-Backend & Data: FastAPI, Python, PostgreSQL, asyncpg, Node.js, JWT, SQLite, Redis
+Backend & Data: FastAPI, Python, PostgreSQL, asyncpg, JWT, SQLite, Redis
 Frontend: Next.js 16, React 19, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query, Zustand
-AI & Automation: LangChain, LangGraph, CrewAI, Groq, OpenAI, Gemini, tool calling, Playwright
-Mobile: Kotlin, Jetpack Compose, Android SDK, Flutter, Dart, Firebase
-Cloud & DevOps: AWS EC2, Docker, Docker Compose, Nginx, Google Cloud, Git
+AI & Automation: LangChain, Groq, tool calling, Playwright, LLM integration
+Cloud & DevOps: AWS EC2, Docker, Docker Compose, Nginx, Git
 Systems & Security: Microservices, dynamic RBAC, API gateways, OTP auth, audit logging
-Languages: Python, TypeScript, JavaScript, Kotlin, Go, SQL
+Integrations: Meta WhatsApp Cloud API, Cloudflare R2, M-Pesa workflows, SMTP email
+Languages: Python, TypeScript, JavaScript, SQL
 
 EXPERIENCE
 
@@ -75,7 +75,7 @@ ACHIEVEMENTS
 
 VOLUNTEER EXPERIENCE
 
-Tech Mentor: Assisted junior students with mobile app development projects, focusing on Flutter and Android development. This involved code reviews, debugging sessions, and guiding best practices for clean code documentation.
+Tech Mentor: Assisted junior students with software development projects, code reviews, debugging sessions, and best practices for clean code documentation.
 
 REFERENCES
 

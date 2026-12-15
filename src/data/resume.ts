@@ -15,7 +15,7 @@ export const resumeData = {
     description: "Comprehensive software development program covering full-stack web development, mobile application development, database management, and modern software engineering practices."
   },
 
-  summary: "Full Stack Developer with hands-on experience building production microservices platforms, AI-powered automation and mobile applications. Currently engineering enterprise systems at Trans Business Machines (TBM) across construction operations, hospitality, HR & property management and procurement intelligence. Skilled in FastAPI, Next.js, PostgreSQL, React, Python, TypeScript and Kotlin, with a strong focus on scalable architecture, security and practical business impact.",
+  summary: "Full Stack Developer with hands-on experience building production microservices platforms and AI-powered automation. Currently engineering enterprise systems at Trans Business Machines (TBM) across construction operations, hospitality, HR & property management and procurement intelligence. Skilled in FastAPI, Next.js, PostgreSQL, React, Python and TypeScript, with a strong focus on scalable architecture, security and practical business impact.",
 
   experience: [
     {
@@ -60,13 +60,13 @@ export const resumeData = {
   ],
 
   skills: {
-    "Backend & Data": ["FastAPI", "Python", "PostgreSQL", "asyncpg", "Node.js", "JWT", "SQLite", "Redis"],
+    "Backend & Data": ["FastAPI", "Python", "PostgreSQL", "asyncpg", "JWT", "SQLite", "Redis"],
     "Frontend": ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "shadcn/ui", "TanStack Query", "Zustand"],
-    "AI & Automation": ["LangChain", "LangGraph", "CrewAI", "Groq", "OpenAI", "Gemini", "Tool Calling", "Playwright"],
-    "Mobile Development": ["Android", "Kotlin", "Jetpack Compose", "Flutter", "Firebase"],
-    "Cloud & DevOps": ["AWS EC2", "Docker", "Nginx", "GCP", "Azure", "Git", "Docker Compose"],
-    "Systems & Security": ["Microservices", "Dynamic RBAC", "API Gateways", "OTP Auth", "HTTP-only JWT", "Audit Logging"],
-    "Programming Languages": ["Python", "TypeScript", "JavaScript", "Kotlin", "Go", "SQL"]
+    "AI & Automation": ["LangChain", "Groq", "Tool Calling", "Playwright", "LLM Integration"],
+    "Cloud & DevOps": ["AWS EC2", "Docker", "Docker Compose", "Nginx", "Git"],
+    "Systems & Security": ["Microservices", "Dynamic RBAC", "API Gateways", "OTP Auth", "Audit Logging"],
+    "Integrations": ["Meta WhatsApp Cloud API", "Cloudflare R2", "M-Pesa Workflows", "SMTP Email"],
+    "Languages": ["Python", "TypeScript", "JavaScript", "SQL"]
   },
 
   projects: [

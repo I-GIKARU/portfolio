@@ -90,12 +90,11 @@ export default function Resume() {
         <div className="mb-8">
           <h2 className="text-2xl font-bold text-blue-900 mb-4 pb-2 border-b-2 border-gray-200">Professional Summary</h2>
           <p className="text-gray-700 leading-relaxed">
-            Full Stack Developer with hands-on experience building production microservices platforms,
-            AI-powered automation and mobile applications. Currently engineering enterprise systems at
-            Trans Business Machines (TBM) across construction operations, hospitality, HR &amp; property
-            management, customer service and procurement intelligence. Skilled in FastAPI, Next.js,
-            PostgreSQL, React, Python, TypeScript and Kotlin, with a strong focus on scalable architecture,
-            security and practical business impact.
+            Full Stack Developer with hands-on experience building production microservices platforms and
+            AI-powered automation. Currently engineering enterprise systems at Trans Business Machines (TBM)
+            across construction operations, hospitality, HR &amp; property management, customer service and
+            procurement intelligence. Skilled in FastAPI, Next.js, PostgreSQL, React, Python and TypeScript,
+            with a strong focus on scalable architecture, security and practical business impact.
           </p>
         </div>
 
@@ -104,12 +103,13 @@ export default function Resume() {
           <h2 className="text-2xl font-bold text-blue-900 mb-4 pb-2 border-b-2 border-gray-200">Technical Skills</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              { title: "Backend & Data", skills: ["FastAPI", "Python", "PostgreSQL", "asyncpg", "Node.js", "JWT", "SQLite", "Redis"] },
-              { title: "Frontend & Web", skills: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "shadcn/ui", "TanStack Query", "Zustand"] },
-              { title: "AI & Automation", skills: ["LangChain", "LangGraph", "CrewAI", "Groq", "OpenAI", "Gemini", "Playwright"] },
-              { title: "Mobile Development", skills: ["Flutter", "Dart", "Kotlin", "Jetpack Compose", "Android SDK", "Firebase"] },
-              { title: "Cloud & DevOps", skills: ["AWS EC2", "Docker", "Nginx", "GCP", "Azure", "Git"] },
-              { title: "Systems & Security", skills: ["Microservices", "Dynamic RBAC", "API Gateways", "OTP Auth", "Audit Logging"] }
+              { title: "Backend & Data", skills: ["FastAPI", "Python", "PostgreSQL", "asyncpg", "JWT", "SQLite", "Redis"] },
+              { title: "Frontend", skills: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "shadcn/ui", "TanStack Query", "Zustand"] },
+              { title: "AI & Automation", skills: ["LangChain", "Groq", "Tool Calling", "Playwright", "LLM Integration"] },
+              { title: "Cloud & DevOps", skills: ["AWS EC2", "Docker", "Docker Compose", "Nginx", "Git"] },
+              { title: "Systems & Security", skills: ["Microservices", "Dynamic RBAC", "API Gateways", "OTP Auth", "Audit Logging"] },
+              { title: "Integrations", skills: ["Meta WhatsApp Cloud API", "Cloudflare R2", "M-Pesa Workflows", "SMTP Email"] },
+              { title: "Languages", skills: ["Python", "TypeScript", "JavaScript", "SQL"] }
             ].map((category, index) => (
               <div key={index} className="bg-gray-50 p-4 rounded-lg border-l-4 border-blue-600">
                 <h4 className="text-blue-900 font-semibold mb-2">{category.title}</h4>
